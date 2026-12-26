@@ -10,7 +10,8 @@
 
 # SOCIALS:
 - Discord → @chamyler
-- Contact → @chamyler
+- Contact → chamyler@proton.me
+
 
 
 
