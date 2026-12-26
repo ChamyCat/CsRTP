@@ -9,12 +9,8 @@
 
 
 # SOCIALS:
-- Discord → discord.gg/6DMUpwqc8k
-- Youtube → youtube.com/[USER=806911]Cham-Studios[/USER]
-- Github → github.com/Cham-Studios
-- X → x.com/StudiosCham
-- Modrinth → https://modrinth.com/user/Cham-Studios
-- Contact → chamstudios@proton.me
+- Discord → @chamyler
+- Contact → @chamyler
 
 
 
