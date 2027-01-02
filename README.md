@@ -8,9 +8,9 @@
 
 
 
-# SOCIALS:
-- Discord → @chamyler
-- Contact → chamyler@proton.me
+# **SOCIALS:**
+**Discord** → @chamyler
+**Server** → https://discord.gg/jYPSW5qXkg
 
 
 
